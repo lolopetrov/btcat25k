@@ -1,15 +1,16 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>BTCAT25K — The Cat Watches 25K</title>
+<title>BTCAT25K — The Cat Recalculates</title>
 
-<meta name="description" content="BTCAT25K is a temporal observation of Bitcoin until it touches 25K before October 2026.">
+<meta name="description" content="BTCAT25K is a temporal observation of Bitcoin. December 2026 — a new Z-log. The model evolves. The cat remains.">
 
-<meta property="og:title" content="BTCAT25K — The Cat Watches 25K">
-<meta property="og:description" content="A timestamp in motion. The cat observes Bitcoin toward 25K until October 2026.">
+<meta property="og:title" content="BTCAT25K — The Cat Recalculates">
+<meta property="og:description" content="25K was the observation. 58K was a chapter. 44K is the present. December 2026 — a new Z-log.">
 <meta property="og:image" content="https://www.btctoday100k.com/assets/btcat25k.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://btcat25k.btctoday100k.com">
@@ -74,12 +75,13 @@ footer{
   border:1px solid #111;
   background:#fff;
   font-family:ui-monospace,monospace;
-  font-size:18px;
+  font-size:16px;
   letter-spacing:.5px;
   margin-top:14px
 }
 
 /* BTCAT25K₀ — second observation */
+
 .observation-zero{
   margin:40px auto 10px;
   padding:24px 18px;
@@ -98,6 +100,19 @@ footer{
 .observation-zero sub{
   font-size:.55em;
 }
+
+.status{
+  font-family:ui-monospace,monospace;
+  font-size:14px;
+  color:#777;
+  letter-spacing:.5px;
+}
+
+.timestamp{
+  font-size:12px;
+  color:#777;
+}
+
 </style>
 </head>
 
@@ -108,12 +123,9 @@ footer{
   alt="BTCAT25K Logo"
 >
 
-<h1>🐱 BTCAT25K — The Cat Watches 25K</h1>
+<h1>🐱 BTCAT25K — The Cat Recalculates</h1>
 
-<p>
-  A temporal observation of Bitcoin until
-  <strong>October 2026</strong>.
-</p>
+<p>A temporal observation of Bitcoin.</p>
 
 <p>
   <em>Not finance. Not a forecast. Just a timestamp in motion.</em>
@@ -121,13 +133,15 @@ footer{
 
 <hr style="margin:32px 0">
 
-<p><strong>Temporal observation</strong></p>
+<p><strong>Original observation</strong></p>
 
 <p>The cat does not trade. The cat observes.</p>
 
 <div class="timer">
-  Time until the 25K moment (Oct 2026):<br>
-  <span id="countdown">loading…</span>
+  Original target: 25K<br>
+  Deadline: October 2026<br><br>
+  Observation window completed.<br>
+  Target not reached.
 </div>
 
 <hr style="margin:28px 0">
@@ -147,32 +161,56 @@ footer{
 </div>
 
 
-<!-- BTCAT25K₀ -->
+<!-- BTCAT25K₀ — December 2026 -->
+
 <div class="observation-zero">
 
   <p>
     <strong>25K was the observation.</strong><br>
-    <strong>58K was the market.</strong>
+    <strong>58K was a chapter.</strong><br>
+    <strong>44K is the present.</strong>
   </p>
 
-  <p>The cat records the difference.</p>
+  <p class="timestamp">
+    December 6, 2026.
+  </p>
+
+  <p>
+    The cat records the difference.
+  </p>
 
   <h2>BTCAT25K<sub>0</sub></h2>
 
   <p>
-    Next observation:<br>
-    <strong>November 2026.</strong> 🐱
+    Almost a year later, Bitcoin is still moving
+    within the original Z-log framework.
+  </p>
+
+  <p>
+    The cat observes.<br>
+    The cat recalculates.
+  </p>
+
+  <p>
+    <strong>December 2026 — a new Z-log.</strong> 🐱
+  </p>
+
+  <p class="status">
+    Recalculating...
   </p>
 
 </div>
 
 
-<p style="margin-top:14px">
-  When it happens, this page will change.<br>
-  From observation to archive.
+<p style="margin-top:24px">
+  The model evolves.<br>
+  The cat remains.
 </p>
 
-<p>Until then, the cat waits.</p>
+<p>
+  The original observation becomes memory.<br>
+  A new observation begins.
+</p>
 
 <p>
   pump.fun:
@@ -219,6 +257,28 @@ footer{
   <li>imitators following the pattern</li>
 </ul>
 
+<h2>From observation to memory</h2>
+
+<p>
+  The original Z-log framework was published on
+  December 27, 2025.
+</p>
+
+<p>
+  The 25K target was not reached within the original
+  observation window.
+  The result remains part of the experiment.
+</p>
+
+<p>
+  Almost one year later, the model is being recalculated
+  using new market data.
+</p>
+
+<p>
+  No new target has been established.
+</p>
+
 <p>It’s a hypothesis. Just meow play.</p>
 
 </article>
@@ -230,41 +290,15 @@ footer{
     target="_blank"
     rel="noopener noreferrer"
   >
-    Technical observation behind the cat
+    Original Z-log — December 2025
   </a>
 </p>
 
 
 <footer>
+  <p>Time · Memory · Observation</p>
   <p>Time is the only roadmap.</p>
 </footer>
-
-
-<script>
-const target = new Date("2026-10-01T00:00:00Z");
-const countdown = document.getElementById("countdown");
-
-function tick(){
-  const now = new Date();
-  let diff = target - now;
-
-  if(diff <= 0){
-    countdown.innerText = "Observation window completed.";
-    return;
-  }
-
-  const d = Math.floor(diff / 86400000);
-  const h = Math.floor((diff % 86400000) / 3600000);
-  const m = Math.floor((diff % 3600000) / 60000);
-  const s = Math.floor((diff % 60000) / 1000);
-
-  countdown.innerText =
-    `${d}d : ${String(h).padStart(2,"0")}h : ${String(m).padStart(2,"0")}m : ${String(s).padStart(2,"0")}s`;
-}
-
-tick();
-setInterval(tick,1000);
-</script>
 
 </body>
 </html>
